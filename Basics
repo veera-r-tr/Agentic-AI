@@ -1,0 +1,17 @@
+Automation is a technology that can do the repeated steps automatically with a minimal human help.
+
+
+Trigger ---> Action
+
+Automation can work without llm.
+
+When someone registers on a platform, they automatically receive a welcome email. 
+
+How to Set up automation:
+
+First, I open n8n and select the Manual Trigger. Then I add Gmail as the second node. After configuring the Gmail node, I click Execute Workflow, and it sends an email.
+
+AI automation:
+
+
+
