@@ -13,5 +13,15 @@ First, I open n8n and select the Manual Trigger. Then I add Gmail as the second 
 
 AI automation:
 
+AI automation is basically automation that uses AI or LLMs to perform tasks like writing emails, generating text, analyzing documents, and processing information.
+
+It usually follows a predefined workflow. We decide the steps, and AI helps us complete those tasks.
+
+Agentic AI automation:
+
+Agentic AI automation is a system where AI agents use LLMs, memory, and tools to achieve a particular goal.
+
+Unlike basic AI automation, an agent can decide what to do next, which tools to use, and how to complete the task. It can perform actions with minimal human intervention.
+
 
 
